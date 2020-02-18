@@ -10,7 +10,7 @@ All of the blog posts for this page are written in [Markdown](https://github.com
 
 Blog posts are formatted in a simple way: At the top of the document, add the metadata. Let's take [this post](https://riddleproject.github.io/announcements/2019/07/25/SSHRC-funding.html) as an example. Here, the header is written like this:
 
-'''
+```
 ---
 layout: post
 title: "New SSHRC Funding for The Riddle Project"
@@ -19,7 +19,7 @@ author: " Jacquelyn Sundberg "
 ---
 
 The Social Sciences and Humanities Research Council...
-'''
+```
 
 You can see that the "layout" is defined as a `post` (because this is a blog post), the title is written as normal, in quotes. Any categories for the post can be added, separated by commas. Here, the only category is `Announcements`. You can add new ones on the fly! The last piece of metadata is the author, again written in quotes. From there, just write out the blog post in markdown syntax. (If you want to get fancy, you can also write in HTML, so really anything is possible with this format. You can add images, links, colors, whatever!)
 
