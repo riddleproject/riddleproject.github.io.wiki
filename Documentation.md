@@ -85,10 +85,6 @@ Now that a story map is built, it needs to be embedded in the website somewhere.
 </iframe>
 ```
 
-The `src` tag points to the location of the map in the repository, and the width and height just specify how big the map should be. What will this look like once it's actually embedded? You can see here:
-
-<iframe src="https://riddleproject.github.com/visualizations/holiday-riddles.html"
-        width="100%" height="500px" frameBorder="0">
-</iframe>
+The `src` tag points to the location of the map in the repository, and the width and height just specify how big the map should be. What will this look like once it's actually embedded? Check out the [Story Map](https://riddleproject.github.io/story-map.html) section of the website.
 
 Now you have a new story map that you can put into a blog post, special page, or anywhere else!
