@@ -46,7 +46,7 @@ The story map will need a title, and the layout will need to be set as `story-la
 
 From there, add in the slides using HTML. Here's the first slide of an example story map:
 
-```
+```html
 <section id='introduction' class='active'>
     <h3>How do holidays play into riddling practices?</h3>
         <p>Many of the riddles in this exhibition originated in 18th-19th century Britain. These were known as Enigmatic Bills of Fare (EBoFs). Enigmatic Bills of Fare were riddling menus which guests would be expected to solve before ordering their meals!</p>
